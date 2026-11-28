@@ -7,7 +7,7 @@
 
 <!-- ================= PROFESSIONAL BANNER ================= -->
 
-<img src="./assets/developer-banner.webp" width="100%" alt="Aniket Sahgal Developer Banner"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/developer-banner.webp" width="100%" alt="Aniket Sahgal Developer Banner"/>
 
 <br/><br/>
 
@@ -166,8 +166,8 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 <td width="50%" align="center">
 
-<a href="https://sehgal1001.github.io/weather-forecast/">
-<img src="./assets/project-weather.svg" width="100%" alt="Weather Forecast Project"/>
+<a href="https://weather-forecast-omega-dusky.vercel.app/">
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-weather.svg" width="100%" alt="Weather Forecast Project"/>
 </a>
 
 </td>
@@ -177,7 +177,7 @@ I like working across the frontend and backend — from shaping a clean interfac
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/Food_Recipie/">
-<img src="./assets/project-recipe.svg" width="100%" alt="Food Recipe Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-recipe.svg" width="100%" alt="Food Recipe Project"/>
 </a>
 
 </td>
@@ -191,7 +191,7 @@ I like working across the frontend and backend — from shaping a clean interfac
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/scientific-calculator/">
-<img src="./assets/project-calculator.svg" width="100%" alt="Scientific Calculator Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-calculator.svg" width="100%" alt="Scientific Calculator Project"/>
 </a>
 
 </td>
@@ -201,7 +201,7 @@ I like working across the frontend and backend — from shaping a clean interfac
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/ultimate-tic-tac-toe/">
-<img src="./assets/project-tictactoe.svg" width="100%" alt="Ultimate Tic Tac Toe Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-tictactoe.svg" width="100%" alt="Ultimate Tic Tac Toe Project"/>
 </a>
 
 </td>
@@ -215,7 +215,7 @@ I like working across the frontend and backend — from shaping a clean interfac
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/premium-sudoku-game/">
-<img src="./assets/project-sudoku.svg" width="100%" alt="Premium Sudoku Game Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-sudoku.svg" width="100%" alt="Premium Sudoku Game Project"/>
 </a>
 
 </td>
@@ -225,7 +225,7 @@ I like working across the frontend and backend — from shaping a clean interfac
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/Portfolio/">
-<img src="./assets/project-portfolio.svg" width="100%" alt="Personal Portfolio Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-portfolio.svg" width="100%" alt="Personal Portfolio Project"/>
 </a>
 
 </td>
@@ -239,7 +239,7 @@ I like working across the frontend and backend — from shaping a clean interfac
 <td width="50%" align="center">
 
 <a href="https://chatbot-aniket.vercel.app/">
-<img src="./assets/project-chatbot.svg" width="100%" alt="AI Chatbot Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-chatbot.svg" width="100%" alt="AI Chatbot Project"/>
 </a>
 
 </td>
@@ -249,7 +249,7 @@ I like working across the frontend and backend — from shaping a clean interfac
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/ExamPro/">
-<img src="./assets/project-exampro.svg" width="100%" alt="ExamPro Online Examination Platform"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-exampro.svg" width="100%" alt="ExamPro Online Examination Platform"/>
 </a>
 
 </td>
@@ -263,7 +263,7 @@ I like working across the frontend and backend — from shaping a clean interfac
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/python-heart-animation/">
-<img src="./assets/project-python-heart.svg" width="100%" alt="Python Heart Animation Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-python-heart.svg" width="100%" alt="Python Heart Animation Project"/>
 </a>
 
 </td>
@@ -273,7 +273,7 @@ I like working across the frontend and backend — from shaping a clean interfac
 <td width="50%" align="center">
 
 <a href="https://github.com/Sehgal1001">
-<img src="./assets/project-fintrack.svg" width="100%" alt="FinTrack Personal Finance Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-fintrack.svg" width="100%" alt="FinTrack Personal Finance Project"/>
 </a>
 
 </td>
@@ -287,17 +287,31 @@ I like working across the frontend and backend — from shaping a clean interfac
 <td width="50%" align="center">
 
 <a href="https://github.com/Sehgal1001">
-<img src="./assets/project-edusphere.svg" width="100%" alt="School ERP Management Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-edusphere.svg" width="100%" alt="School ERP Management Project"/>
 </a>
 
 </td>
 
-<!-- PROJECT 12 : CRYSTALIZED PARTICLE SPHERE -->
+<!-- PROJECT 12 : CRYSTALLIZED PARTICLE SPHERE -->
 
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/Crystalized-Ball-Interactive-Particle-Sphere/">
-<img src="./assets/project-crystalized-sphere.svg" width="100%" alt="Crystalized Interactive Particle Sphere Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-crystalized-sphere.svg" width="100%" alt="Crystallized Interactive Particle Sphere Project"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<!-- PROJECT 13 : BANK NETWORK MONITOR -->
+
+<td colspan="2" align="center">
+
+<a href="https://bank-network-monitor.onrender.com/">
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-bank-network-monitor.svg" width="85%" alt="Bank Network Monitor Project"/>
 </a>
 
 </td>
@@ -352,10 +366,9 @@ I like working across the frontend and backend — from shaping a clean interfac
 <div align="center">
 
 <img
-  width="100%"
-  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sehgal1001&theme=github-compact&hide_border=true&area=true"
-  alt="GitHub Contribution Activity Graph"
-/>
+width="100%"
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sehgal1001&theme=github-compact&hide_border=true&area=true"
+alt="GitHub Contribution Activity Graph"/>
 
 </div>
 
@@ -368,10 +381,9 @@ I like working across the frontend and backend — from shaping a clean interfac
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/output/github-contribution-grid-snake-dark.svg"
-  width="100%"
-  alt="GitHub Contribution Snake Animation"
-/>
+src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/output/github-contribution-grid-snake-dark.svg"
+width="100%"
+alt="GitHub Contribution Snake Animation"/>
 
 </div>
 
@@ -392,53 +404,51 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 <div align="center">
 
-<h3>
-<b>⚪ ANIKET'S DEVELOPER TERMINAL ⚪</b>
-</h3>
+<h3><strong>ANIKET'S DEVELOPER TERMINAL</strong></h3>
 
 </div>
 
 <div align="center">
 
 <pre>
-<span>╭──────────────────────────────────────────────────╮</span>
-<span>│             ANIKET'S DEVELOPER TERMINAL         │</span>
-<span>╰──────────────────────────────────────────────────╯</span>
+╭──────────────────────────────────────────────────╮
+│              DEVELOPER INFORMATION              │
+╰──────────────────────────────────────────────────╯
 
-<span>$ whoami</span>
-<span>  Aniket Sahgal</span>
+WHOAMI
+  Aniket Sahgal
 
-<span>$ role</span>
-<span>  Full Stack Developer | CSE Student</span>
+ROLE
+  Full Stack Developer | CSE Student
 
-<span>$ frontend</span>
-<span>  HTML · CSS · JavaScript · React</span>
+FRONTEND
+  HTML · CSS · JavaScript · React
 
-<span>$ backend</span>
-<span>  Node.js · Express.js</span>
+BACKEND
+  Node.js · Express.js
 
-<span>$ database</span>
-<span>  MongoDB · MySQL</span>
+DATABASE
+  MongoDB · MySQL
 
-<span>$ programming</span>
-<span>  C++ · JavaScript</span>
+PROGRAMMING
+  C++ · JavaScript
 
-<span>$ tools</span>
-<span>  Git · GitHub · VS Code · Postman</span>
+TOOLS
+  Git · GitHub · VS Code · Postman
 
-<span>$ currently</span>
-<span>  Building projects</span>
-<span>  Learning new technologies</span>
-<span>  Improving problem-solving skills</span>
+CURRENTLY
+  Building projects
+  Learning new technologies
+  Improving problem-solving skills
 
-<span>$ goal</span>
-<span>  Build meaningful software</span>
-<span>  Become better every day</span>
+GOAL
+  Build meaningful software
+  Become better every day
 
-<span>$ status</span>
-<span>  ONLINE · OPEN TO LEARNING · READY TO BUILD</span>
+STATUS
+  ONLINE · OPEN TO LEARNING · READY TO BUILD
 
-<span>╰── Thanks for visiting my profile! 🚀 ──╯</span>
+╰── Thanks for visiting my profile! 🚀 ──╯
 </pre>
 
 </div>

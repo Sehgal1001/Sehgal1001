@@ -166,7 +166,7 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 <td width="50%" align="center">
 
-<a href="https://sehgal1001.github.io/weather-forecast/">
+<a href="https://weather-forecast-omega-dusky.vercel.app/">
 <img src="./assets/project-weather.svg" width="100%" alt="Weather Forecast Project"/>
 </a>
 
@@ -292,12 +292,26 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 </td>
 
-<!-- PROJECT 12 : CRYSTALIZED PARTICLE SPHERE -->
+<!-- PROJECT 12 : CRYSTALLIZED PARTICLE SPHERE -->
 
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/Crystalized-Ball-Interactive-Particle-Sphere/">
 <img src="./assets/project-crystalized-sphere.svg" width="100%" alt="Crystalized Interactive Particle Sphere Project"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<!-- PROJECT 13 : BANK NETWORK MONITOR -->
+
+<td colspan="2" align="center">
+
+<a href="https://bank-network-monitor.onrender.com/">
+<img src="./assets/project-bank-network-monitor.svg" width="85%" alt="Bank Network Monitor Project"/>
 </a>
 
 </td>
@@ -392,53 +406,51 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 <div align="center">
 
-<h3>
-<b>⚪ ANIKET'S DEVELOPER TERMINAL ⚪</b>
-</h3>
+<h3><strong>ANIKET'S DEVELOPER TERMINAL</strong></h3>
 
 </div>
 
 <div align="center">
 
 <pre>
-<span>╭──────────────────────────────────────────────────╮</span>
-<span>│             ANIKET'S DEVELOPER TERMINAL         │</span>
-<span>╰──────────────────────────────────────────────────╯</span>
+╭──────────────────────────────────────────────────╮
+│              DEVELOPER INFORMATION              │
+╰──────────────────────────────────────────────────╯
 
-<span>$ whoami</span>
-<span>  Aniket Sahgal</span>
+WHOAMI
+  Aniket Sahgal
 
-<span>$ role</span>
-<span>  Full Stack Developer | CSE Student</span>
+ROLE
+  Full Stack Developer | CSE Student
 
-<span>$ frontend</span>
-<span>  HTML · CSS · JavaScript · React</span>
+FRONTEND
+  HTML · CSS · JavaScript · React
 
-<span>$ backend</span>
-<span>  Node.js · Express.js</span>
+BACKEND
+  Node.js · Express.js
 
-<span>$ database</span>
-<span>  MongoDB · MySQL</span>
+DATABASE
+  MongoDB · MySQL
 
-<span>$ programming</span>
-<span>  C++ · JavaScript</span>
+PROGRAMMING
+  C++ · JavaScript
 
-<span>$ tools</span>
-<span>  Git · GitHub · VS Code · Postman</span>
+TOOLS
+  Git · GitHub · VS Code · Postman
 
-<span>$ currently</span>
-<span>  Building projects</span>
-<span>  Learning new technologies</span>
-<span>  Improving problem-solving skills</span>
+CURRENTLY
+  Building projects
+  Learning new technologies
+  Improving problem-solving skills
 
-<span>$ goal</span>
-<span>  Build meaningful software</span>
-<span>  Become better every day</span>
+GOAL
+  Build meaningful software
+  Become better every day
 
-<span>$ status</span>
-<span>  ONLINE · OPEN TO LEARNING · READY TO BUILD</span>
+STATUS
+  ONLINE · OPEN TO LEARNING · READY TO BUILD
 
-<span>╰── Thanks for visiting my profile! 🚀 ──╯</span>
+╰── Thanks for visiting my profile! 🚀 ──╯
 </pre>
 
 </div>

@@ -5,8 +5,6 @@
 
 <div align="center">
 
-<!-- ================= PROFESSIONAL BANNER ================= -->
-
 <img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/developer-banner.webp" width="100%" alt="Aniket Sahgal Developer Banner"/>
 
 <br/><br/>
@@ -30,8 +28,6 @@
 
 ---
 
-<!-- ================= ABOUT ================= -->
-
 <h2 align="center">✦ A LITTLE ABOUT ME</h2>
 
 <div align="center">
@@ -52,26 +48,26 @@ I like working across the frontend and backend — from shaping a clean interfac
 <tr>
 <td align="center" width="25%">
 <h3>🎨</h3>
-<b>Design</b>
-<br/><sub>Clear, responsive interfaces</sub>
+<b>Design</b><br/>
+<sub>Clear, responsive interfaces</sub>
 </td>
 
 <td align="center" width="25%">
 <h3>⚙️</h3>
-<b>Develop</b>
-<br/><sub>Useful web applications</sub>
+<b>Develop</b><br/>
+<sub>Useful web applications</sub>
 </td>
 
 <td align="center" width="25%">
 <h3>🧩</h3>
-<b>Problem Solve</b>
-<br/><sub>Thoughtful solutions</sub>
+<b>Problem Solve</b><br/>
+<sub>Thoughtful solutions</sub>
 </td>
 
 <td align="center" width="25%">
 <h3>🌱</h3>
-<b>Keep Learning</b>
-<br/><sub>Consistent improvement</sub>
+<b>Keep Learning</b><br/>
+<sub>Consistent improvement</sub>
 </td>
 </tr>
 </table>
@@ -85,21 +81,16 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 ---
 
-<!-- ================= TECH STACK ================= -->
-
 <h2 align="center">⚡ TECH STACK & TOOLKIT</h2>
 
 <p align="center">
 <i>Technologies and tools I use to design, build, and improve web applications.</i>
 </p>
 
-<br/>
-
 <div align="center">
 
 <table>
 <tr>
-
 <td align="center" width="50%">
 
 <h3>01 · FRONTEND DEVELOPMENT</h3>
@@ -115,11 +106,9 @@ I like working across the frontend and backend — from shaping a clean interfac
 <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark"/>
 
 </td>
-
 </tr>
 
 <tr>
-
 <td align="center" width="50%">
 
 <h3>03 · DATABASES</h3>
@@ -135,21 +124,12 @@ I like working across the frontend and backend — from shaping a clean interfac
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
 
 </td>
-
 </tr>
 </table>
 
 </div>
 
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,100:8B5CF6&height=2" width="55%"/>
-</div>
-
 ---
-
-<!-- ================= PROJECT SHOWCASE ================= -->
 
 <h2 align="center">🚀 THE PROJECT TRAY</h2>
 
@@ -162,8 +142,6 @@ I like working across the frontend and backend — from shaping a clean interfac
 <table>
 <tr>
 
-<!-- PROJECT 01 : WEATHER FORECAST -->
-
 <td width="50%" align="center">
 
 <a href="https://weather-forecast-omega-dusky.vercel.app/">
@@ -172,8 +150,6 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 </td>
 
-<!-- PROJECT 02 : FOOD RECIPE -->
-
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/Food_Recipie/">
@@ -181,12 +157,9 @@ I like working across the frontend and backend — from shaping a clean interfac
 </a>
 
 </td>
-
 </tr>
 
 <tr>
-
-<!-- PROJECT 03 : SCIENTIFIC CALCULATOR -->
 
 <td width="50%" align="center">
 
@@ -196,8 +169,6 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 </td>
 
-<!-- PROJECT 04 : ULTIMATE TIC TAC TOE -->
-
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/ultimate-tic-tac-toe/">
@@ -205,36 +176,28 @@ I like working across the frontend and backend — from shaping a clean interfac
 </a>
 
 </td>
-
 </tr>
 
 <tr>
-
-<!-- PROJECT 05 : PREMIUM SUDOKU -->
 
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/premium-sudoku-game/">
-<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-sudoku.svg" width="100%" alt="Premium Sudoku Game Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-sudoku.svg" width="100%" alt="Premium Sudoku Game"/>
 </a>
 
 </td>
-
-<!-- PROJECT 06 : PERSONAL PORTFOLIO -->
 
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/Portfolio/">
-<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-portfolio.svg" width="100%" alt="Personal Portfolio Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-portfolio.svg" width="100%" alt="Personal Portfolio"/>
 </a>
 
 </td>
-
 </tr>
 
 <tr>
-
-<!-- PROJECT 07 : AI CHATBOT -->
 
 <td width="50%" align="center">
 
@@ -244,8 +207,6 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 </td>
 
-<!-- PROJECT 08 : EXAMPRO -->
-
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/ExamPro/">
@@ -253,22 +214,17 @@ I like working across the frontend and backend — from shaping a clean interfac
 </a>
 
 </td>
-
 </tr>
 
 <tr>
 
-<!-- PROJECT 09 : PYTHON HEART ANIMATION -->
-
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/python-heart-animation/">
-<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-python-heart.svg" width="100%" alt="Python Heart Animation Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-python-heart.svg" width="100%" alt="Python Heart Animation"/>
 </a>
 
 </td>
-
-<!-- PROJECT 10 : FINTRACK -->
 
 <td width="50%" align="center">
 
@@ -277,12 +233,9 @@ I like working across the frontend and backend — from shaping a clean interfac
 </a>
 
 </td>
-
 </tr>
 
 <tr>
-
-<!-- PROJECT 11 : SCHOOL ERP -->
 
 <td width="50%" align="center">
 
@@ -292,30 +245,24 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 </td>
 
-<!-- PROJECT 12 : CRYSTALLIZED PARTICLE SPHERE -->
-
 <td width="50%" align="center">
 
 <a href="https://sehgal1001.github.io/Crystalized-Ball-Interactive-Particle-Sphere/">
-<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-crystalized-sphere.svg" width="100%" alt="Crystallized Interactive Particle Sphere Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-crystalized-sphere.svg" width="100%" alt="Crystalized Interactive Particle Sphere"/>
 </a>
 
 </td>
-
 </tr>
 
 <tr>
 
-<!-- PROJECT 13 : BANK NETWORK MONITOR -->
-
 <td colspan="2" align="center">
 
 <a href="https://bank-network-monitor.onrender.com/">
-<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-bank-network-monitor.svg" width="85%" alt="Bank Network Monitor Project"/>
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-bank-network-monitor.svg" width="75%" alt="Bank Network Monitor Project"/>
 </a>
 
 </td>
-
 </tr>
 </table>
 
@@ -327,13 +274,11 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 <br/><br/>
 
-<b>✦ PLAN · BUILD · TEST · IMPROVE ✦</b>
+**✦ PLAN · BUILD · TEST · IMPROVE ✦**
 
 </div>
 
 ---
-
-<!-- ================= GITHUB DASHBOARD ================= -->
 
 <h2 align="center">📊 GITHUB DASHBOARD</h2>
 
@@ -359,22 +304,18 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 ---
 
-<!-- ================= CONTRIBUTION ACTIVITY GRAPH ================= -->
-
 <h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
 
 <div align="center">
 
 <img
 width="100%"
-src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sehgal1001&theme=github-compact&hide_border=true&area=true"
+src="https://github-readme-activity-graph.vercel.app/graph?username=Sehgal1001&bg_color=0D1425&color=00E5FF&line=9B75FF&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph"
 alt="GitHub Contribution Activity Graph"/>
 
 </div>
 
 ---
-
-<!-- ================= CONTRIBUTION SNAKE ================= -->
 
 <h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
 
@@ -389,8 +330,6 @@ alt="GitHub Contribution Snake Animation"/>
 
 ---
 
-<!-- ================= DEVELOPER TERMINAL ================= -->
-
 <h2 align="center">⌨️ DEVELOPER TERMINAL</h2>
 
 <div align="center">
@@ -398,112 +337,48 @@ alt="GitHub Contribution Snake Animation"/>
 <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00D6A0?style=for-the-badge&labelColor=10172B"/>
 <img src="https://img.shields.io/badge/USER-ANIKET-9B75FF?style=for-the-badge&labelColor=10172B"/>
 
-</div>
-
-<br/>
-
-<div align="center">
-
-<h3><strong>ANIKET'S DEVELOPER TERMINAL</strong></h3>
-
-</div>
-
-<div align="center">
-
-<pre>
-╭──────────────────────────────────────────────────╮
-│              DEVELOPER INFORMATION              │
-╰──────────────────────────────────────────────────╯
-
-WHOAMI
-  Aniket Sahgal
-
-ROLE
-  Full Stack Developer | CSE Student
-
-FRONTEND
-  HTML · CSS · JavaScript · React
-
-BACKEND
-  Node.js · Express.js
-
-DATABASE
-  MongoDB · MySQL
-
-PROGRAMMING
-  C++ · JavaScript
-
-TOOLS
-  Git · GitHub · VS Code · Postman
-
-CURRENTLY
-  Building projects
-  Learning new technologies
-  Improving problem-solving skills
-
-GOAL
-  Build meaningful software
-  Become better every day
-
-STATUS
-  ONLINE · OPEN TO LEARNING · READY TO BUILD
-
-╰── Thanks for visiting my profile! 🚀 ──╯
-</pre>
-
-</div>
-
----
-
-<!-- ================= CONNECT WITH ME ================= -->
-
-<h2 align="center">🤝 CONNECT WITH ME</h2>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:8B5CF6,100:00E5FF&height=3" width="55%"/>
-
-<h3>Have an idea or want to build something together?</h3>
-
-<p>
-I'm happy to connect with fellow developers, exchange ideas,
-learn from others, and collaborate on meaningful projects.
-</p>
-
-<br/>
-
-<a href="https://github.com/Sehgal1001">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/aniket-sahgal-297a67276">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT_WITH_ME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-EMAIL_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
 <br/><br/>
 
-<b>✦ CONNECT · COLLABORATE · GROW ✦</b>
+<h3>
+<kbd> ANIKET'S DEVELOPER TERMINAL </kbd>
+</h3>
 
 </div>
 
----
+```text
+$ whoami
+> Aniket Sahgal
 
-<!-- ================= FOOTER ================= -->
+$ role
+> Full Stack Developer | CSE Student
 
-<div align="center">
+$ frontend
+> HTML | CSS | JavaScript | React
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070B18,30:171044,70:075985,100:070B18&height=155&section=footer&animation=twinkling"/>
+$ backend
+> Node.js | Express.js
 
-<h3>BUILD. CREATE. INNOVATE.</h3>
+$ database
+> MongoDB | MySQL
 
-<b>Thanks for visiting my GitHub profile! 💜</b>
+$ programming
+> C++ | JavaScript
 
-<br/>
+$ tools
+> Git | GitHub | VS Code | Postman
 
-<sub>Designed and crafted by Aniket Sahgal.</sub>
+$ currently
+> Building projects
+> Learning new technologies
+> Improving problem-solving skills
 
-</div>
+$ goal
+> Build meaningful software
+> Become a better developer every day
+
+$ status
+> ONLINE
+> OPEN TO LEARNING
+> READY TO BUILD
+
+> Thanks for visiting my profile! 🚀

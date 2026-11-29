@@ -313,6 +313,21 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 </td>
 
+<!-- PROJECT 14 : CRYSTAL MUSIC -->
+<tr>
+
+<td width="50%" align="center">
+
+<a href="YOUR_MUSIC_PLAYER_LIVE_LINK">
+<img src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-crystalwave.svg" width="100%" alt="CrystalWave Immersive Music Player"/>
+</a>
+
+</td>
+
+<td width="50%" align="center">
+</td>
+
+</tr>
 </tr>
 </table>
 

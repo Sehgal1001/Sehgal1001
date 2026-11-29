@@ -318,7 +318,7 @@ I like working across the frontend and backend — from shaping a clean interfac
   <td width="50%" align="center"></td>
 
   <td width="50%" align="center">
-    <a href="YOUR_MUSIC_PLAYER_LIVE_LINK">
+    <a href="https://sehgal1001.github.io/Crystalized-Music-Player/">
       <img
         src="https://raw.githubusercontent.com/Sehgal1001/Sehgal1001/main/assets/project-crystalwave.svg"
         width="100%"

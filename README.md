@@ -302,6 +302,17 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 </td>
 
+<!-- PROJECT 13 : BANK NETWORK MONITOR -->
+<tr>
+
+<td width="50%" align="center">
+
+<a href="https://bank-network-monitor.onrender.com/">
+<img src="./assets/project-bank-network-monitor.svg" width="100%" alt="BANK NETWORK MONITOR PROJECT"/>
+</a>
+
+</td>
+
 </tr>
 </table>
 

@@ -342,29 +342,43 @@ I like working across the frontend and backend — from shaping a clean interfac
 
 ---
 
+
 <!-- ================= GITHUB DASHBOARD ================= -->
 
 <h2 align="center">📊 GITHUB DASHBOARD</h2>
 
 <p align="center">
-<i>A snapshot of my public GitHub activity.</i>
+  <i>A snapshot of my public GitHub activity.</i>
 </p>
 
 <div align="center">
 
-<a href="https://github.com/Sehgal1001">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sehgal1001&show_icons=true&hide_border=true&bg_color=0D1425&title_color=00E5FF&text_color=FFFFFF&icon_color=9B75FF&rank_icon=github" alt="Aniket's GitHub Statistics"/>
-</a>
+  <a href="https://github.com/Sehgal1001">
+    <img
+      height="180"
+      src="https://github-readme-stats.vercel.app/api?username=Sehgal1001&show_icons=true&hide_border=true&theme=transparent&title_color=00E5FF&text_color=FFFFFF&icon_color=9B75FF&rank_icon=github"
+      alt="Aniket's GitHub Statistics"
+    />
+  </a>
 
-<a href="https://github.com/Sehgal1001">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sehgal1001&layout=compact&hide_border=true&bg_color=0D1425&title_color=00E5FF&text_color=FFFFFF" alt="Most Used Languages"/>
-</a>
+  <a href="https://github.com/Sehgal1001">
+    <img
+      height="180"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sehgal1001&layout=compact&hide_border=true&theme=transparent&title_color=00E5FF&text_color=FFFFFF"
+      alt="Most Used Languages"
+    />
+  </a>
 
-<br/><br/>
+  <br/><br/>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=Sehgal1001&theme=dark&hide_border=true&background=0D1425&ring=00E5FF&fire=9B75FF&currStreakLabel=00E5FF" alt="GitHub Contribution Streak"/>
+  <img
+    width="72%"
+    src="https://streak-stats.demolab.com?user=Sehgal1001&theme=dark&hide_border=true&background=0D1425&ring=00E5FF&fire=9B75FF&currStreakLabel=00E5FF"
+    alt="GitHub Contribution Streak"
+  />
 
 </div>
+
 
 ---
 
